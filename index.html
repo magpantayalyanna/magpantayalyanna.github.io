@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Alyanna, a 4th Year IT student at PUP-STC aspiring to be a data analyst, with a web development background.">
-  <title>Alyanna | Aspiring Data Analyst</title>
+  <meta name="description" content="Portfolio of Alyanna Ria O. Magpantay, a 4th Year IT student at PUP-STC aspiring to be a data analyst, with a web development background.">
+  <title>Alyanna Ria O. Magpantay | Aspiring Data Analyst</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <style>
@@ -49,12 +49,11 @@
     .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; position: relative; }
     .badge { display: inline-flex; gap: 8px; align-items: center; padding: 6px 14px; border: 1px solid var(--line); border-radius: 50px; font-size: .8rem; color: var(--muted); background: var(--bg2); }
     .badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--pink); display: block; box-shadow: 0 0 8px var(--pink); }
-    h1 { font-size: clamp(2.5rem, 5.6vw, 4rem); line-height: 1.08; font-weight: 800; letter-spacing: -.02em; margin: 22px 0 18px; }
-    .hero-p { color: var(--muted); font-size: 1.08rem; max-width: 500px; margin-bottom: 32px; }
+    h1 { font-size: clamp(1.9rem, 4.4vw, 3.1rem); line-height: 1.1; font-weight: 800; letter-spacing: .01em; text-transform: uppercase; margin: 20px 0 8px; }
+    .role { font-size: clamp(1.25rem, 2.6vw, 1.7rem); font-weight: 700; margin-bottom: 18px; }
+    .avatar { display: block; width: 190px; height: 190px; border-radius: 50%; object-fit: cover; object-position: center 25%; border: 5px solid var(--bg); box-shadow: 0 0 0 4px var(--pink), 0 24px 56px var(--glow); margin-bottom: 28px; }
+    .hero-p { color: var(--muted); font-size: 1.05rem; max-width: 520px; margin-bottom: 32px; }
     .btns { display: flex; gap: 14px; flex-wrap: wrap; }
-    .photo-row { display: flex; align-items: center; gap: 14px; margin-top: 40px; }
-    .photo-row img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid var(--pink); }
-    .photo-row small { color: var(--muted); display: block; font-size: .82rem; }
 
     /* Code window */
     .win { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 60px var(--glow); overflow: hidden; }
@@ -123,6 +122,9 @@
       .proj.featured { grid-column: auto; flex-direction: column; }
       .featured-art { border-left: 0; border-top: 1px solid var(--line); min-height: 140px; }
       .stats { grid-template-columns: 1fr; }
+      .hero-grid > div:first-child { text-align: center; }
+      .avatar, .hero-p { margin-left: auto; margin-right: auto; }
+      .btns { justify-content: center; }
       .stack { grid-template-columns: 1fr; } .tile.wide { grid-column: auto; }
       section { padding: 72px 0; }
     }
@@ -135,7 +137,6 @@
     <div class="wrap nav-in">
       <a href="#home" class="logo">&lt;alyanna /&gt;</a>
       <div class="nav-links">
-        <a href="#about">About</a>
         <a href="#stack">Stack</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
@@ -148,23 +149,21 @@
     <div class="wrap">
       <div class="hero-grid">
         <div>
+          <img src="pictures/profile_pic.jpg" class="avatar" alt="Portrait of Alyanna Ria O. Magpantay">
           <span class="badge"><i></i> 4th Year IT · PUP-STC</span>
-          <h1>I turn <span class="grad">data</span> into clear, useful insights.</h1>
-          <p class="hero-p">Hi, I'm Alyanna, an IT student passionate about data analysis. I work with Python and databases like MySQL and SQLite, and my web development background helps me build the tools around the data.</p>
+          <h1>Alyanna Ria O. Magpantay</h1>
+          <p class="role grad">Aspiring Data Analyst</p>
+          <p class="hero-p">I turn data into clear, useful insights. I'm a fourth-year IT student who enjoys finding patterns in data and working with Python, MySQL, and SQLite, while my web development background helps me build the tools around the data.</p>
           <div class="btns">
             <a href="#projects" class="btn btn-main">View Projects →</a>
             <a href="Magpantay_Alyanna_CV.pdf" target="_blank" rel="noopener" class="btn btn-ghost">📄 View CV</a>
-          </div>
-          <div class="photo-row">
-            <img src="pictures/profile_pic.jpg" alt="Portrait of Alyanna">
-            <div><strong>Alyanna</strong><small>Aspiring Data Analyst</small></div>
           </div>
         </div>
 
         <div class="win">
           <div class="win-bar"><i></i><i></i><i></i><span class="mono">analyst.js</span></div>
 <div class="code mono"><span class="k">const</span> analyst = {
-  name: <span class="s">"Alyanna"</span>,
+  name: <span class="s">"Alyanna Ria O. Magpantay"</span>,
   role: <span class="s">"Aspiring Data Analyst"</span>,
   school: <span class="s">"PUP-STC"</span>,
   languages: [<span class="s">"Python"</span>, <span class="s">"PHP"</span>, <span class="s">"JS"</span>, <span class="s">"Java"</span>, <span class="s">"C++"</span>],
@@ -185,19 +184,6 @@
       </div>
     </div>
   </header>
-
-  <section id="about">
-    <div class="wrap about-grid">
-      <div>
-        <p class="eyebrow">// about</p>
-        <h2>Turning data into useful answers.</h2>
-      </div>
-      <div>
-        <p>I'm a fourth-year Information Technology student at PUP-STC with a growing passion for data analysis. I enjoy working with data, finding the patterns in it, and turning them into insights people can act on.</p>
-        <p>My web development background, from simple pages to API-powered apps, lets me build the tools that collect and present data. I'm always learning and sharpening my skills.</p>
-      </div>
-    </div>
-  </section>
 
   <section id="stack" style="padding-top:0">
     <div class="wrap">
@@ -275,7 +261,7 @@
 
   <footer>
     <div class="wrap foot">
-      <span>© 2026 Alyanna. All rights reserved.</span>
+      <span>© 2026 Alyanna Ria O. Magpantay. All rights reserved.</span>
       <span class="mono">yanariamagpantay@gmail.com</span>
     </div>
   </footer>
