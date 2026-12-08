@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Alyanna Ria O. Magpantay, a 4th Year IT student at PUP-STC aspiring to be a data analyst, with a web development background.">
-  <title>Alyanna Ria O. Magpantay | POrtfolio </title>
+  <title>Alyanna Ria O. Magpantay | PORTFOLIO </title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <style>
@@ -46,24 +46,16 @@
     /* Hero */
     #home { padding: 90px 0 70px; position: relative; overflow: hidden; }
     #home::before { content: ""; position: absolute; top: -140px; right: -120px; width: 520px; height: 520px; background: radial-gradient(circle, var(--glow), transparent 70%); pointer-events: none; }
-    .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; position: relative; }
     .badge { display: inline-flex; gap: 8px; align-items: center; padding: 6px 14px; border: 1px solid var(--line); border-radius: 50px; font-size: .8rem; color: var(--muted); background: var(--bg2); }
     .badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--pink); display: block; box-shadow: 0 0 8px var(--pink); }
-    h1 { font-size: clamp(1.9rem, 4.4vw, 3.1rem); line-height: 1.1; font-weight: 800; letter-spacing: .01em; text-transform: uppercase; margin: 20px 0 8px; }
+    h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); line-height: 1.1; font-weight: 800; letter-spacing: .01em; text-transform: uppercase; margin: 20px 0 8px; }
     .role { font-size: clamp(1.25rem, 2.6vw, 1.7rem); font-weight: 700; margin-bottom: 18px; }
-    .avatar { display: block; width: 190px; height: 190px; border-radius: 50%; object-fit: cover; object-position: center 25%; border: 5px solid var(--bg); box-shadow: 0 0 0 4px var(--pink), 0 24px 56px var(--glow); margin-bottom: 28px; }
+    .avatar { display: block; width: 100%; max-width: 330px; aspect-ratio: 1; margin: 0 auto; border-radius: 50%; object-fit: cover; object-position: center 25%; border: 6px solid var(--bg); box-shadow: 0 0 0 5px var(--pink), 0 30px 70px var(--glow); }
     .hero-p { color: var(--muted); font-size: 1.05rem; max-width: 520px; margin-bottom: 32px; }
     .btns { display: flex; gap: 14px; flex-wrap: wrap; }
 
     /* Code window */
-    .win { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 60px var(--glow); overflow: hidden; }
-    .win-bar { display: flex; gap: 7px; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); background: var(--bg2); }
-    .win-bar i { width: 11px; height: 11px; border-radius: 50%; background: var(--line); display: block; }
-    .win-bar i:first-child { background: var(--pink); }
-    .win-bar span { margin-left: 10px; font-size: .75rem; color: var(--muted); }
-    .code { padding: 22px; font-size: .86rem; line-height: 1.85; overflow-x: auto; white-space: pre; }
-    .k { color: var(--pink); } .s { color: #ffc2de; } .c { color: var(--muted); }
-    [data-theme="light"] .s { color: #a02a6d; }
 
     .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 64px; }
     .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; }
@@ -122,8 +114,10 @@
       .proj.featured { grid-column: auto; flex-direction: column; }
       .featured-art { border-left: 0; border-top: 1px solid var(--line); min-height: 140px; }
       .stats { grid-template-columns: 1fr; }
-      .hero-grid > div:first-child { text-align: center; }
-      .avatar, .hero-p { margin-left: auto; margin-right: auto; }
+      .hero-photo { order: -1; }
+      .avatar { max-width: 220px; }
+      .hero-text { text-align: center; }
+      .hero-p { margin-left: auto; margin-right: auto; }
       .btns { justify-content: center; }
       .stack { grid-template-columns: 1fr; } .tile.wide { grid-column: auto; }
       section { padding: 72px 0; }
@@ -148,8 +142,7 @@
   <header id="home">
     <div class="wrap">
       <div class="hero-grid">
-        <div>
-          <img src="pictures/profile_pic.jpg" class="avatar" alt="Portrait of Alyanna Ria O. Magpantay">
+        <div class="hero-text">
           <span class="badge"><i></i> 4th Year IT · PUP-STC</span>
           <h1>Alyanna Ria O. Magpantay</h1>
           <p class="role grad">Aspiring Data Analyst</p>
@@ -159,21 +152,8 @@
             <a href="Magpantay_Alyanna_CV.pdf" target="_blank" rel="noopener" class="btn btn-ghost">📄 View CV</a>
           </div>
         </div>
-
-        <div class="win">
-          <div class="win-bar"><i></i><i></i><i></i><span class="mono">analyst.js</span></div>
-<div class="code mono"><span class="k">const</span> analyst = {
-  name: <span class="s">"Alyanna Ria O. Magpantay"</span>,
-  role: <span class="s">"Aspiring Data Analyst"</span>,
-  school: <span class="s">"PUP-STC"</span>,
-  languages: [<span class="s">"Python"</span>, <span class="s">"PHP"</span>, <span class="s">"JS"</span>, <span class="s">"Java"</span>, <span class="s">"C++"</span>],
-  databases: [<span class="s">"MySQL"</span>, <span class="s">"SQLite"</span>],
-  web: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"Bootstrap"</span>],
-  tools: [<span class="s">"Git"</span>, <span class="s">"VS Code"</span>, <span class="s">"Claude"</span>],
-  learning: <span class="k">true</span>
-};
-
-<span class="c">// Turning data into decisions.</span></div>
+        <div class="hero-photo">
+          <img src="pictures/profile_pic.jpg" class="avatar" alt="Portrait of Alyanna Ria O. Magpantay">
         </div>
       </div>
 
